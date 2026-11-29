@@ -1,4 +1,5 @@
-import dotenv from "dotenv"
+import dotenv from "dotenv";
+import type { SignOptions } from "jsonwebtoken";
 import path from "path";
 
 dotenv.config({ path: path.resolve('.env') })
@@ -10,5 +11,6 @@ const config = {
     jwt_secret: process.env.JWT_SECRET,
     jwt_expires_in: process.env.JWT_EXPIRES_IN
 }
+
 
 export default config
