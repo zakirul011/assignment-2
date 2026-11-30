@@ -4,7 +4,7 @@ import jwtHelpers from "../../utils/jwtHelpter";
 import passwordHelpers from "../../utils/passwordHelpers";
 import type { IUser } from "./auth.interface";
 
-
+// USER REGISTRATION
 const registration = async (payload: IUser) => {
     const { name, email, password, role } = payload
 
@@ -39,7 +39,7 @@ const registration = async (payload: IUser) => {
     }
 }
 
-
+// USER LOGIN
 const login = async ({ email, password }: { email: string, password: string }) => {
     if (!email || !password) {
         throw new AppError(400, "validation failure")

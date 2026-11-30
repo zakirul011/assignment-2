@@ -7,7 +7,7 @@ const port = config.port
 const startServer = async () => {
     try {
         app.listen(port, () => {
-            console.log(`Server is listerning on port: ${port}.`);
+            console.log(`Server is listerning on port: ${port}`);
         })
 
         const time = await pool.query(`SELECT NOW()`)
