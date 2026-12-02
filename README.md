@@ -6,8 +6,8 @@ The project follows a modular and organized architecture to ensure maintainabili
 
 ## Assignment Links
 
-- **GitHub Repository (Public):** Add GitHub Repository URL
-- **Live Deployment (Public):** Add Live Deployment URL
+- **GitHub Repository (Public):** [https://github.com/zakirul011/assignment-2.git](https://github.com/zakirul011/assignment-2.git)
+- **Live Deployment (Public):** [https://express-assignment-2-sigma.vercel.app/](https://express-assignment-2-sigma.vercel.app/)
 - **Interview Video (Public):** Add Interview Video URL
 
 ## Features
@@ -112,7 +112,7 @@ EventHive/
             └── booking.service.ts
 ```
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
 Follow these steps to run the project locally.
 
@@ -121,15 +121,7 @@ Follow these steps to run the project locally.
 bash
 
 ```bash
-git clone <your-github-repository-url>
-```
-
-### 2\. Navigate to the Project Directory
-
-bash
-
-```bash
-cd EventHive
+git clone https://github.com/zakirul011/assignment-2.git
 ```
 
 ### 3\. Install Dependencies
@@ -150,12 +142,10 @@ env
 
 ```env
 PORT=5000
-DATABASE_URL=your_mongodb_connection_string
+DATABASE_URL=your_connection_string
 JWT_SECRET=your_jwt_secret
 JWT_EXPIRES_IN=7d
 ```
-
-**Note:** Update the environment variable names according to your actual project configuration. Never commit your `.env` file or expose sensitive credentials.
 
 ### 5\. Run the Application
 
@@ -185,7 +175,7 @@ npm start
 
 _The commands above assume the corresponding scripts are configured in**`package.json`**._
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 EventHive follows a modular architecture with clear separation of responsibilities.
 
@@ -221,7 +211,7 @@ Each module follows a controller-service-route pattern.
 | Service    | Contains business logic                |
 | Interface  | Defines TypeScript types and contracts |
 
-## 🔐 Security
+## Security
 
 The application uses several security practices:
 
@@ -231,7 +221,7 @@ The application uses several security practices:
 - Environment variables for sensitive configuration.
 - Centralized error handling.
 
-## 📡 API Modules
+## API Modules
 
 The application provides REST API endpoints organized into three main modules:
 
@@ -246,36 +236,7 @@ The application provides REST API endpoints organized into three main modules:
 text
 
 ```text
-/api
+/api/v1/
 ```
 
 Refer to the application routes for the complete list of available endpoints.
-
-## 🧪 Testing
-
-You can test the API endpoints using tools such as:
-
-- Postman
-- Thunder Client
-- cURL
-
-Make sure the server is running before sending API requests.
-
-## 📌 Future Improvements
-
-- Role-based access control.
-- Event search, filtering, and pagination.
-- Booking cancellation and management.
-- Event capacity and availability validation.
-- Automated API testing.
-- API documentation using Swagger.
-
-## 👨‍💻 Author
-
-Developed as part of **Assignment 2 – EventHive**.
-
----
-
-⭐ If you find this project useful, feel free to explore the repository and share your feedback. :::
-
-**Before submitting\*\***:\*\* Replace the three assignment links, verify the environment variable names against your actual code, and make sure the npm scripts match your `package.json`. Also, remove any features from the README that you haven't implemented yet.

@@ -6,14 +6,17 @@ import jwtHelpers from "../utils/jwtHelpter";
 
 
 const verifyToken: RequestHandler = (req, res, next) => {
-    const token = req.headers.authorization
+    let token = req.headers.authorization
 
     if (!token) {
         throw new AppError(401, "missing/invalid token")
     }
 
     try {
-        const decode = jwtHelpers.verifyToken(token)
+        if (token.startsWith("Bearer")) {
+            token = token.split(" ")[1]
+        }
+        const decode = jwtHelpers.verifyToken(token as string)
         req.user = decode as JwtPayload
         next()
     } catch (error) {
