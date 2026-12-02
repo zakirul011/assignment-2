@@ -1,5 +1,7 @@
 import { Router } from "express";
 import authController from "./auth.controller";
+import pool from "../../config/db";
+import sendResponse from "../../utils/sendResponse";
 
 const router = Router()
 

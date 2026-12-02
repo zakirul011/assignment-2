@@ -1,4 +1,5 @@
 import pool from "../../config/db";
+import type { Role } from "../../types";
 import AppError from "../../utils/appError";
 import jwtHelpers from "../../utils/jwtHelpter";
 import passwordHelpers from "../../utils/passwordHelpers";
@@ -7,8 +8,9 @@ import type { IUser } from "./auth.interface";
 // USER REGISTRATION
 const registration = async (payload: IUser) => {
     const { name, email, password, role } = payload
+    const roles: Role[] = ['organizer', 'attendee']
 
-    if (!name || !email || !password) {
+    if (!name || !email || !password || (role && !roles.includes(role))) {
         throw new AppError(400, "validation failure")
     }
 
@@ -59,8 +61,8 @@ const login = async ({ email, password }: { email: string, password: string }) =
     }
 
     const token = jwtHelpers.generateToken({
-        "id": user.id,
-        "role": user.role
+        id: user.id,
+        role: user.role
     })
 
     const { password: _, ...userInfo } = user

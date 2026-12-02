@@ -34,7 +34,7 @@ const createEvent = async (id: number, payload: IEvent) => {
 const getAllEvents = async (search: string) => {
 
     let query = `SELECT * FROM events ORDER BY created_at DESC`
-    let params: string[] = []
+    let params = []
 
     if (search) {
         query = `
@@ -69,11 +69,11 @@ const getSingleEvent = async (id: string) => {
                 e.available_seats, 
                 e.price, 
                 e.organizer_id, 
-                    json_build_object(
-                        'id', u.id,
-                        'name', u.name,
-                        'email', u.email
-                    ) as organizer,
+                json_build_object(
+                    'id', u.id,
+                    'name', u.name,
+                    'email', u.email
+                ) as organizer,
                 e.created_at, 
                 e.updated_at
             FROM events e
@@ -130,7 +130,8 @@ const updateEvent = async (id: string, payload: Partial<IEvent>) => {
                 location = COALESCE($5, location),
                 total_seats = COALESCE($6, total_seats),
                 available_seats = COALESCE($7, available_seats),
-                price = COALESCE($8, price)
+                price = COALESCE($8, price),
+                updated_at = CURRENT_TIMESTAMP
             WHERE id = $9
             RETURNING *
         `, [title, description, category, date, location, total_seats, available_seats, price, id])

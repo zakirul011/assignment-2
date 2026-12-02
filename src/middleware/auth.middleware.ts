@@ -28,11 +28,7 @@ const authorizedRoles = (...roles: Role[]) => {
         }
 
         if (!roles.includes(req.user.role)) {
-            if (roles[0] === "organizer" && roles.length === 1) {
-                throw new AppError(403, "caller is not an organizer")
-            } else {
-                throw new AppError(403, "caller is not a user")
-            }
+            throw new AppError(403, `caller is not an ${roles.join(" or ")}`)
         }
 
         next()
