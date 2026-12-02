@@ -2,67 +2,15 @@
 
 EventHive is an event management and booking platform backend built with **Node.js, Express.js, TypeScript, and PostgreSQL**. It provides RESTful APIs for user authentication, event management, and event bookings.
 
-The project follows a modular and organized architecture to ensure maintainability, scalability, and clean separation of concerns.
-
 ## Assignment Links
 
-- **GitHub Repository (Public):** [https://github.com/zakirul011/assignment-2.git](https://github.com/zakirul011/assignment-2.git)
-- **Live Deployment (Public):** [https://express-assignment-2-sigma.vercel.app/](https://express-assignment-2-sigma.vercel.app/)
-- **Interview Video (Public):** Add Interview Video URL
-
-## Features
-
-### Authentication & Authorization
-
-- User registration and login.
-- Secure password hashing.
-- JWT-based authentication.
-- Protected routes using authentication middleware.
-- Token-based authorization.
-
-### Event Management
-
-- Create and manage events.
-- Retrieve event information.
-- Update event details.
-- Delete events.
-- Structured event-related API endpoints.
-
-### Booking Management
-
-- Create event bookings.
-- Retrieve booking information.
-- Manage bookings.
-- Dedicated booking service and controller architecture.
-
-### Additional Features
-
-- Centralized error handling.
-- Reusable response utilities.
-- Environment-based configuration.
-- PostgreSQL database integration.
-- TypeScript for type safety.
-- Modular architecture following separation of concerns.
-
-## Technologies Used
-
-| Technology | Purpose                         |
-| ---------- | ------------------------------- |
-| Node.js    | JavaScript runtime              |
-| Express.js | Backend framework               |
-| TypeScript | Type safety                     |
-| PostgreSQL | SQL database                    |
-| JWT        | Authentication                  |
-| bcrypt     | Password hashing                |
-| dotenv     | Environment variable management |
+- **GitHub Repository:** [https://github.com/zakirul011/assignment-2.git](https://github.com/zakirul011/assignment-2.git)
+- **Live Deployment:** [https://express-assignment-2-sigma.vercel.app/](https://express-assignment-2-sigma.vercel.app/)
+- **Interview Video:** [https://drive.google.com/open?id=1hyr8LDefxMSYb2eS6iRjSCogkQQ4bAa-&usp=drive_fs](https://drive.google.com/open?id=1hyr8LDefxMSYb2eS6iRjSCogkQQ4bAa-&usp=drive_fs)
 
 ## Project Structure
 
-text
-
-```text
-EventHive/
-│
+```
 ├── README.md
 ├── package.json
 ├── package-lock.json
@@ -111,6 +59,52 @@ EventHive/
             ├── booking.routes.ts
             └── booking.service.ts
 ```
+
+## Features
+
+### Authentication & Authorization
+
+- User registration and login.
+- Secure password hashing.
+- JWT-based authentication.
+- Protected routes using authentication middleware.
+- Token-based authorization.
+
+### Event Management
+
+- Create and manage events.
+- Retrieve event information.
+- Update event details.
+- Delete events.
+- Structured event-related API endpoints.
+
+### Booking Management
+
+- Create event bookings.
+- Retrieve booking information.
+- Manage bookings.
+- Dedicated booking service and controller architecture.
+
+### Additional Features
+
+- Centralized error handling.
+- Reusable response utilities.
+- Environment-based configuration.
+- PostgreSQL database integration.
+- TypeScript for type safety.
+- Modular architecture following separation of concerns.
+
+## Technologies Used
+
+| Technology | Purpose                         |
+| ---------- | ------------------------------- |
+| Node.js    | JavaScript runtime              |
+| Express.js | Backend framework               |
+| TypeScript | Type safety                     |
+| PostgreSQL | SQL database                    |
+| JWT        | Authentication                  |
+| bcrypt     | Password hashing                |
+| dotenv     | Environment variable management |
 
 ## Installation & Setup
 
